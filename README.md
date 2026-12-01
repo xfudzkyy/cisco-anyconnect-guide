@@ -1,5 +1,8 @@
 # Cisco AnyConnect — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Cisco AnyConnect setup guide](https://xfudzkyy.github.io/cisco-anyconnect-guide/)
+
 ---
 
 <table>
